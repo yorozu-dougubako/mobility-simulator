@@ -6,18 +6,18 @@
 <link rel="icon" type="image/svg+xml" href="favicon-parking.svg">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>移動シミュレーター｜駐車場料金計算シミュレーター</title>
-<meta name="description" content="駐車場の料金体系（基本料金・無料時間・最大料金）を入れるだけで、駐車料金を試算できる無料ツール。周辺の駐車場を地図で探せる試作機能つき。行程カゴ対応。" />
+<meta name="description" content="「最大料金」の看板、結局いくらになる？基本料金・無料時間・上限を入れると駐車料金を試算します。近くの駐車場を地図で探す試作機能も付いています。" />
 <link rel="canonical" href="https://yorozu-dougubako.github.io/mobility-simulator/parking.html" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="移動シミュレーター" />
 <meta property="og:title" content="移動シミュレーター｜駐車場料金計算シミュレーター" />
-<meta property="og:description" content="基本料金・無料時間・最大料金から駐車料金を試算。周辺の駐車場を地図で探せる試作機能つき。" />
+<meta property="og:description" content="「最大料金」の看板、結局いくらになる？基本料金・無料時間・上限を入れると駐車料金を試算します。近くの駐車場を地図で探す試作機能も付いています。" />
 <meta property="og:url" content="https://yorozu-dougubako.github.io/mobility-simulator/parking.html" />
 <meta property="og:image" content="https://yorozu-dougubako.github.io/mobility-simulator/ogp.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3970535652265626" crossorigin="anonymous"></script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "WebApplication", "name": "駐車場料金計算シミュレーター", "url": "https://yorozu-dougubako.github.io/mobility-simulator/parking.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "基本料金・無料時間・最大料金から駐車料金を試算できる無料ツール。周辺の駐車場を地図で探せる試作機能つき。", "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "移動シミュレーター", "url": "https://yorozu-dougubako.github.io/mobility-simulator/"}}
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "駐車場料金計算シミュレーター", "url": "https://yorozu-dougubako.github.io/mobility-simulator/parking.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "description": "「最大料金」の看板、結局いくらになる？基本料金・無料時間・上限を入れると駐車料金を試算します。近くの駐車場を地図で探す試作機能も付いています。", "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "移動シミュレーター", "url": "https://yorozu-dougubako.github.io/mobility-simulator/"}}
 </script>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <style>
@@ -322,9 +322,9 @@ gtag('config', 'G-QQ4435VBMK');
     <p class="pp-footer"><button type="button" class="pp-link" data-pp-open>プライバシーポリシー</button></p>
 </main>
 <details data-fold-guide="1" style="margin:1.5rem auto;max-width:960px;padding:0 1rem;line-height:1.8;"><summary style="cursor:pointer;font-weight:bold;">駐車場料金計算の料金体系の入れ方・最大料金の扱い</summary><div style="border:1px solid rgba(128,128,128,.45);border-radius:12px;padding:1rem 1.2rem;background:rgba(128,128,128,.08);">
-<h3 style="margin:1rem 0 .3rem;font-size:1.05em;">使い方</h3><p style="margin:.3rem 0;">プリセットの料金パターンを選ぶか、基本料金とその単位、無料時間、最大料金とその適用方法を手入力し、駐車時間を入れると料金が出ます。行程カゴにも入れられます。周辺の駐車場マップは試作機能です。</p>
-<h3 style="margin:1rem 0 .3rem;font-size:1.05em;">仕組み・根拠</h3><p style="margin:.3rem 0;">入力された料金体系を時間に当てはめて計算します。最大料金は「何時間ごとか」「1回限りか」で結果が大きく変わるため、適用方法の選択が要点です。</p>
-<h3 style="margin:1rem 0 .3rem;font-size:1.05em;">注意点</h3><p style="margin:.3rem 0;">実際の駐車場は提携割引や夜間料金、車両制限など条件が細かく分かれます。現地の看板表示を正としてください。</p>
+<h3 style="margin:1rem 0 .3rem;font-size:1.05em;">看板の料金体系をそのまま入れる</h3><p style="margin:.3rem 0;">プリセットの料金パターンを選ぶか、基本料金とその単位、無料時間、最大料金とその適用方法を手入力し、駐車時間を入れると料金が出ます。行程カゴにも入れられます。周辺の駐車場マップは試作機能です。</p>
+<h3 style="margin:1rem 0 .3rem;font-size:1.05em;">最大料金の扱いが要点</h3><p style="margin:.3rem 0;">入力された料金体系を時間に当てはめて計算します。最大料金は「何時間ごとか」「1回限りか」で結果が大きく変わるため、適用方法の選択が要点です。</p>
+<h3 style="margin:1rem 0 .3rem;font-size:1.05em;">現地の看板が正解</h3><p style="margin:.3rem 0;">実際の駐車場は提携割引や夜間料金、車両制限など条件が細かく分かれます。現地の看板表示を正としてください。</p>
 </div></details>
 <!-- yd-related:start -->
 <nav aria-label="関連ツール" style="max-width:960px;margin:28px auto;padding:16px 20px;border:1px solid rgba(128,128,128,.45);border-radius:12px;line-height:1.6;">
